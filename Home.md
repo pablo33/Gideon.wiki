@@ -8,8 +8,12 @@ This page is for ToSQLite3 branch. I'm making a revision of the full code.
 * You can watch a folder in order to retrieve files .torrent and launch Transmission Service if it doesn't already launched.
 * You can watch a folder for image files and they will be moved to a tmp place. They will be used as image repository for movies covers.
 * You can add manually torrents to transmission, they will also be tracked for processing once completed. This torrents will be stored as new entries in Database.
-
-**Next histories**
 * If a torrent is manually deleted from Transmission before its deliver, it will be marked as 'Deleted' in the database.
 
+**Next histories**
+Notifications: * An e-mail should be sent if a torrent is added into the database.
+
+
+
+  
 
