@@ -9,11 +9,8 @@ This page is for ToSQLite3 branch. I'm making a revision of the full code.
 * You can have a hot-folder for image files and they will be moved to a tmp place. They will be used as image repository covers.
 * You can add manually torrents to transmission, they will also be tracked for processing once completed. Those torrents will be stored as new entries in Database.
 * If a torrent is manually deleted from Transmission before it has been delivered, it will be marked as 'Deleted' in the database.
+* Notifications: * An e-mail should be sent if a torrent is added into the database.
+
 
 **Next histories**  
-Notifications: * An e-mail should be sent if a torrent is added into the database.
-
-
-
-  
-
+A torrent has to be processed when it is finished. An e-mail has to be sent with de hole process afterwards.
