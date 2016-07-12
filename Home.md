@@ -13,5 +13,5 @@ This page is for ToSQLite3 branch. I'm making a revision of the full code.
 * A torrent has to be processed when it is finished. An e-mail has to be sent with de hole process afterwards.
 
 **Next histories**  
-* Autostart Transmission Service when the machine starts and there are some torrent file incomplete, or one .torrent is dropped from hot-folder.  
+* Autostart Transmission Service when the machine starts and there are some incomplete torrent file  
 * Cover assignment Service: assign covers to videos  
