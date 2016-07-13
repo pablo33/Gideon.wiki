@@ -13,7 +13,8 @@ This page is for ToSQLite3 branch. I'm making a revision of the full code.
 * A pre-delivered state have to be sent to the user when a torrent is added.  
 * Torrents with a valid Case have to be processed when finished. Torrents with no Case remains at Default Download folder.  
 * An e-mail has to be sent with de hole process after a torrent is delivered to its destination.  
+* Auto-start Transmission Service when the machine starts and there are some incomplete torrent file.  
 
 **Next histories**  
-* Auto-start Transmission Service when the machine starts and there are some incomplete torrent file.  
 * Cover assignment Service: auto check and assign covers to videos.
+
