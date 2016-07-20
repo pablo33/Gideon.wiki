@@ -17,4 +17,5 @@ This page is for ToSQLite3 branch. I'm making a revision of the full code.
 * Cover assignment Service: auto check and assign covers to videos.  
 
 **Next histories**  
-* Torrent delete policy, due to finished status(downloaded and seeded limit), or time since it was completely downloaded (days).
+* Torrent delete policy, due to finished status(downloaded and seeded limit), or time since it was completely downloaded (days).  
+** Notes: out of this policy: Torrents that have been manually completted
