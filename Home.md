@@ -15,7 +15,9 @@ This page is for ToSQLite3 branch. I'm making a revision of the full code.
 * An e-mail has to be sent with de hole process after a torrent is delivered to its destination.  
 * Auto-start Transmission Service when the machine starts and there are some incomplete torrent file, e-mail pending list of torrents.  
 * Cover assignment Service: auto check and assign covers to videos.  
+* Torrent delete policy, due to finished status(downloaded and seeded limit), or time since it was completely downloaded (days).  
+** Notes: out of this policy: Torrents that have been manually completed; Torrents that seeds forever  
+
 
 **Next histories**  
-* Torrent delete policy, due to finished status(downloaded and seeded limit), or time since it was completely downloaded (days).  
-** Notes: out of this policy: Torrents that have been manually completted
+Configure users and notifications, each user should receive its own e-mails based on topics.  
