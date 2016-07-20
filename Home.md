@@ -14,7 +14,7 @@ This page is for ToSQLite3 branch. I'm making a revision of the full code.
 * Torrents with a valid Case have to be processed when finished. Torrents with no Case remains at Default Download folder.  
 * An e-mail has to be sent with de hole process after a torrent is delivered to its destination.  
 * Auto-start Transmission Service when the machine starts and there are some incomplete torrent file, e-mail pending list of torrents.  
+* Cover assignment Service: auto check and assign covers to videos.  
 
 **Next histories**  
-* Cover assignment Service: auto check and assign covers to videos.
-
+* Torrent delete policy, due to finished status(downloaded and seeded limit), or time since it was completely downloaded (days).
