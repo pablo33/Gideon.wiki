@@ -17,7 +17,8 @@ This page is for ToSQLite3 branch. I'm making a revision of the full code.
 * Cover assignment Service: auto check and assign covers to videos.  
 * Torrent delete policy, due to finished status(downloaded and seeded limit), or time since it was completely downloaded (days).  
 ** Notes: out of this policy: Torrents that have been manually completed; Torrents that seeds forever  
+Configure users and notifications, each user should receive its own e-mails based on topics. 
 
 
 **Next histories**  
-Configure users and notifications, each user should receive its own e-mails based on topics.  
+* Avoid process downloaded files while playing movies.  
