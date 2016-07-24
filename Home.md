@@ -20,5 +20,5 @@ This page is for ToSQLite3 branch. I'm doing a revision of the full code.
 * Configure users and notifications, each user should receive its own e-mails based on topics. 
 * Avoid process downloaded files while playing movies. (Mplayer or vlc)  
 
-**Next histories**  
-There aren't more stories for now  
+**Next stories:  
+Track cover assignaments in database, match them with a previous downloaded torrent id.  
