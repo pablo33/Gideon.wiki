@@ -1,10 +1,10 @@
 Welcome to the TRWorkflow wiki!
 
-This page is for ToSQLite3 branch. I'm making a revision of the full code.
+This page is for ToSQLite3 branch. I'm doing a revision of the full code.
 
 **Histories already coded:**
 
-* Torrents are tracked in a SQLite3 Database.
+* Torrents are tracked in an SQLite3 Database.
 * You can have a hot-folder in order to retrieve files .torrent and launch Transmission Service if it doesn't have been launched yet.
 * You can have a hot-folder for image files and they will be moved to a tmp place. They will be used as image repository covers.
 * You can add manually torrents to transmission, they will also be tracked for processing.
@@ -18,7 +18,7 @@ This page is for ToSQLite3 branch. I'm making a revision of the full code.
 * Torrent delete policy, due to finished status(downloaded and seeded limit), or time since it was completely downloaded (days).  
 ** Notes: out of this policy: Torrents that have been manually completed; Torrents that seeds forever  
 * Configure users and notifications, each user should receive its own e-mails based on topics. 
-
+* Avoid process downloaded files while playing movies. (Mplayer or vlc)  
 
 **Next histories**  
-* Avoid process downloaded files while playing movies.  
+There aren't more stories for now  
