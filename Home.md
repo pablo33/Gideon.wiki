@@ -1,7 +1,5 @@
 Welcome to the TRWorkflow wiki!
 
-This page is for ToSQLite3 branch. I'm doing a revision of the full code.
-
 **Histories already coded:**
 
 * Torrents are tracked in an SQLite3 Database.
