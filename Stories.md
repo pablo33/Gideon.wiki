@@ -19,6 +19,6 @@ This is a list of histories that are being coded. There is not roadmap or goal t
 * Configure users and notifications, each user should receive its own set of event driven e-mails.
 * Avoid process downloaded files while playing videos. (Mplayer or vlc)  
 * Track cover assignments in database, match them with a previous downloaded torrent id.  
+* Generate a torrent report by torrent DB_id based on events at message board. Date oriented.  
 
 ## Next stories:  
-* Generate a torrent report by torrent DB_id based on events at message board. Date oriented.
