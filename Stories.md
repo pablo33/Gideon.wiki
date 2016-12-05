@@ -19,7 +19,7 @@ This is a list of histories that are being coded. There is not roadmap or goal t
 * Configure users and notifications, each user can receive its own set of event e-mails.
 * Avoid process downloaded files (copy or move files) while playing videos with Mplayer or vlc. So the system does not freezes.  
 * Track cover assignments in database, match them with a previous downloaded torrent id.  
-* Generate a torrent report by torrent DB_id based on events at message board. Date oriented.
+* Generate a torrent report by torrent DB_id based on events at message board. Date oriented.  
+* Add a file-storage retention policy, if HD is going low in space, send an e-mail and delete older torrents.  
 
 ## Next stories:
-* Add a file-storage retention policy, if HD is going low in space, send an e-mail and delete older torrents.
