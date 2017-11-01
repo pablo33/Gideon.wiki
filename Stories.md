@@ -21,6 +21,7 @@ This is a list of histories that are being coded. There is not roadmap or goal t
 * Track cover assignments in database, match them with a previous downloaded torrent id.  
 * Generate a torrent report by torrent DB_id based on events at message board. Date oriented.  
 * Added a file-storage retention policy, if HD is going low in space, send an e-mail and delete older torrents.  
+* Uncompress rar files stored at hot-folder. and uncompress them to be processed as another set of files.  
 
 ## Next stories:  
-* Uncompress rar files stored at hot-folder. and uncompress them to be processed as another set of files.
+* Trate series as a new destination.  
