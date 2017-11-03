@@ -24,4 +24,4 @@ This is a list of histories that are being coded. There is not roadmap or goal t
 * Uncompress rar files stored at hot-folder. and uncompress them to be processed as another set of files.  
 
 ## Next stories:  
-* Trate series as a new destination.  
+* Process identified series as a new default destination.  
